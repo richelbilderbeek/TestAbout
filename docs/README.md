@@ -8,5 +8,4 @@ TestAbout is one of [Richèl Bilderbeek's testing tools](https://richelbilderbee
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/TestAbout)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
